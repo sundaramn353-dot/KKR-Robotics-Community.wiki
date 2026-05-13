@@ -4,7 +4,7 @@ This log is the official record of technical challenges and solutions documented
 
 | Date | Category | Issue / Error | Professional Solution | Contributor |
 | :--- | :--- | :--- | :--- | :--- |
-| 12-05-26 | **PID** | PID Tuning issue (Oscillation) | Adjusted `Kp` value to dampen movements and stabilized the PID loop. | Sundar |
+| 12-05-26 | **PID** | PID Tuning issue (Oscillation) | Adjusted `Kp` value to dampen movements and stabilized the PID loop. | Community Lead  |
 | 13-05-26 | **Nav2** | Costmap2D: Message Filter dropping message | Synchronize system clocks between robot and workstation. Check Lidar frequency. | KKR Expert |
 | 13-05-26 | **Nav2** | No recovery behaviors available | Verify `recovery_server` is in the launch file. Check for local planner obstacles. | KKR Expert |
 | 13-05-26 | **Gazebo** | Model not found: `[model_name]` | Add model path to `GAZEBO_MODEL_PATH` environment variable in `.bashrc`. | Community Lead |
